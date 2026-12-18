@@ -1,0 +1,27 @@
+
+
+# AI GitHub Agent safety defaults
+.env
+.env.*
+!.env.example
+.npmrc
+
+.venv/
+venv/
+node_modules/
+__pycache__/
+.git/
+
+*.pkl
+*.pickle
+*.joblib
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
